@@ -1,0 +1,1282 @@
+[
+ {
+  "id": 1,
+  "name": "乾",
+  "upper": "乾",
+  "lower": "乾",
+  "palace": "乾",
+  "element": "金",
+  "shi": 6,
+  "ying": 3,
+  "stage": "本宫",
+  "lines": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "symbol": "䷀"
+ },
+ {
+  "id": 2,
+  "name": "坤",
+  "upper": "坤",
+  "lower": "坤",
+  "palace": "坤",
+  "element": "土",
+  "shi": 6,
+  "ying": 3,
+  "stage": "本宫",
+  "lines": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "symbol": "䷁"
+ },
+ {
+  "id": 3,
+  "name": "屯",
+  "upper": "坎",
+  "lower": "震",
+  "palace": "坎",
+  "element": "水",
+  "shi": 2,
+  "ying": 5,
+  "stage": "二世",
+  "lines": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "symbol": "䷂"
+ },
+ {
+  "id": 4,
+  "name": "蒙",
+  "upper": "艮",
+  "lower": "坎",
+  "palace": "离",
+  "element": "火",
+  "shi": 4,
+  "ying": 1,
+  "stage": "四世",
+  "lines": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "symbol": "䷃"
+ },
+ {
+  "id": 5,
+  "name": "需",
+  "upper": "坎",
+  "lower": "乾",
+  "palace": "坤",
+  "element": "土",
+  "shi": 4,
+  "ying": 1,
+  "stage": "游魂",
+  "lines": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "symbol": "䷄"
+ },
+ {
+  "id": 6,
+  "name": "讼",
+  "upper": "乾",
+  "lower": "坎",
+  "palace": "离",
+  "element": "火",
+  "shi": 4,
+  "ying": 1,
+  "stage": "游魂",
+  "lines": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1
+  ],
+  "symbol": "䷅"
+ },
+ {
+  "id": 7,
+  "name": "师",
+  "upper": "坤",
+  "lower": "坎",
+  "palace": "坎",
+  "element": "水",
+  "shi": 3,
+  "ying": 6,
+  "stage": "归魂",
+  "lines": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "symbol": "䷆"
+ },
+ {
+  "id": 8,
+  "name": "比",
+  "upper": "坎",
+  "lower": "坤",
+  "palace": "坤",
+  "element": "土",
+  "shi": 3,
+  "ying": 6,
+  "stage": "归魂",
+  "lines": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "symbol": "䷇"
+ },
+ {
+  "id": 9,
+  "name": "小畜",
+  "upper": "巽",
+  "lower": "乾",
+  "palace": "巽",
+  "element": "木",
+  "shi": 1,
+  "ying": 4,
+  "stage": "一世",
+  "lines": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "symbol": "䷈"
+ },
+ {
+  "id": 10,
+  "name": "履",
+  "upper": "乾",
+  "lower": "兑",
+  "palace": "艮",
+  "element": "土",
+  "shi": 5,
+  "ying": 2,
+  "stage": "五世",
+  "lines": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   1
+  ],
+  "symbol": "䷉"
+ },
+ {
+  "id": 11,
+  "name": "泰",
+  "upper": "坤",
+  "lower": "乾",
+  "palace": "坤",
+  "element": "土",
+  "shi": 3,
+  "ying": 6,
+  "stage": "三世",
+  "lines": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "symbol": "䷊"
+ },
+ {
+  "id": 12,
+  "name": "否",
+  "upper": "乾",
+  "lower": "坤",
+  "palace": "乾",
+  "element": "金",
+  "shi": 3,
+  "ying": 6,
+  "stage": "三世",
+  "lines": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "symbol": "䷋"
+ },
+ {
+  "id": 13,
+  "name": "同人",
+  "upper": "乾",
+  "lower": "离",
+  "palace": "离",
+  "element": "火",
+  "shi": 3,
+  "ying": 6,
+  "stage": "归魂",
+  "lines": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "symbol": "䷌"
+ },
+ {
+  "id": 14,
+  "name": "大有",
+  "upper": "离",
+  "lower": "乾",
+  "palace": "乾",
+  "element": "金",
+  "shi": 3,
+  "ying": 6,
+  "stage": "归魂",
+  "lines": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "symbol": "䷍"
+ },
+ {
+  "id": 15,
+  "name": "谦",
+  "upper": "坤",
+  "lower": "艮",
+  "palace": "兑",
+  "element": "金",
+  "shi": 5,
+  "ying": 2,
+  "stage": "五世",
+  "lines": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  "symbol": "䷎"
+ },
+ {
+  "id": 16,
+  "name": "豫",
+  "upper": "震",
+  "lower": "坤",
+  "palace": "震",
+  "element": "木",
+  "shi": 1,
+  "ying": 4,
+  "stage": "一世",
+  "lines": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "symbol": "䷏"
+ },
+ {
+  "id": 17,
+  "name": "随",
+  "upper": "兑",
+  "lower": "震",
+  "palace": "震",
+  "element": "木",
+  "shi": 3,
+  "ying": 6,
+  "stage": "归魂",
+  "lines": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "symbol": "䷐"
+ },
+ {
+  "id": 18,
+  "name": "蛊",
+  "upper": "艮",
+  "lower": "巽",
+  "palace": "巽",
+  "element": "木",
+  "shi": 3,
+  "ying": 6,
+  "stage": "归魂",
+  "lines": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "symbol": "䷑"
+ },
+ {
+  "id": 19,
+  "name": "临",
+  "upper": "坤",
+  "lower": "兑",
+  "palace": "坤",
+  "element": "土",
+  "shi": 2,
+  "ying": 5,
+  "stage": "二世",
+  "lines": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "symbol": "䷒"
+ },
+ {
+  "id": 20,
+  "name": "观",
+  "upper": "巽",
+  "lower": "坤",
+  "palace": "乾",
+  "element": "金",
+  "shi": 4,
+  "ying": 1,
+  "stage": "四世",
+  "lines": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "symbol": "䷓"
+ },
+ {
+  "id": 21,
+  "name": "噬嗑",
+  "upper": "离",
+  "lower": "震",
+  "palace": "巽",
+  "element": "木",
+  "shi": 5,
+  "ying": 2,
+  "stage": "五世",
+  "lines": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "symbol": "䷔"
+ },
+ {
+  "id": 22,
+  "name": "贲",
+  "upper": "艮",
+  "lower": "离",
+  "palace": "艮",
+  "element": "土",
+  "shi": 1,
+  "ying": 4,
+  "stage": "一世",
+  "lines": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "symbol": "䷕"
+ },
+ {
+  "id": 23,
+  "name": "剥",
+  "upper": "艮",
+  "lower": "坤",
+  "palace": "乾",
+  "element": "金",
+  "shi": 5,
+  "ying": 2,
+  "stage": "五世",
+  "lines": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "symbol": "䷖"
+ },
+ {
+  "id": 24,
+  "name": "复",
+  "upper": "坤",
+  "lower": "震",
+  "palace": "坤",
+  "element": "土",
+  "shi": 1,
+  "ying": 4,
+  "stage": "一世",
+  "lines": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "symbol": "䷗"
+ },
+ {
+  "id": 25,
+  "name": "无妄",
+  "upper": "乾",
+  "lower": "震",
+  "palace": "巽",
+  "element": "木",
+  "shi": 4,
+  "ying": 1,
+  "stage": "四世",
+  "lines": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "symbol": "䷘"
+ },
+ {
+  "id": 26,
+  "name": "大畜",
+  "upper": "艮",
+  "lower": "乾",
+  "palace": "艮",
+  "element": "土",
+  "shi": 2,
+  "ying": 5,
+  "stage": "二世",
+  "lines": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "symbol": "䷙"
+ },
+ {
+  "id": 27,
+  "name": "颐",
+  "upper": "艮",
+  "lower": "震",
+  "palace": "巽",
+  "element": "木",
+  "shi": 4,
+  "ying": 1,
+  "stage": "游魂",
+  "lines": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "symbol": "䷚"
+ },
+ {
+  "id": 28,
+  "name": "大过",
+  "upper": "兑",
+  "lower": "巽",
+  "palace": "震",
+  "element": "木",
+  "shi": 4,
+  "ying": 1,
+  "stage": "游魂",
+  "lines": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "symbol": "䷛"
+ },
+ {
+  "id": 29,
+  "name": "坎",
+  "upper": "坎",
+  "lower": "坎",
+  "palace": "坎",
+  "element": "水",
+  "shi": 6,
+  "ying": 3,
+  "stage": "本宫",
+  "lines": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  "symbol": "䷜"
+ },
+ {
+  "id": 30,
+  "name": "离",
+  "upper": "离",
+  "lower": "离",
+  "palace": "离",
+  "element": "火",
+  "shi": 6,
+  "ying": 3,
+  "stage": "本宫",
+  "lines": [
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "symbol": "䷝"
+ },
+ {
+  "id": 31,
+  "name": "咸",
+  "upper": "兑",
+  "lower": "艮",
+  "palace": "兑",
+  "element": "金",
+  "shi": 3,
+  "ying": 6,
+  "stage": "三世",
+  "lines": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ],
+  "symbol": "䷞"
+ },
+ {
+  "id": 32,
+  "name": "恒",
+  "upper": "震",
+  "lower": "巽",
+  "palace": "震",
+  "element": "木",
+  "shi": 3,
+  "ying": 6,
+  "stage": "三世",
+  "lines": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "symbol": "䷟"
+ },
+ {
+  "id": 33,
+  "name": "遯",
+  "upper": "乾",
+  "lower": "艮",
+  "palace": "乾",
+  "element": "金",
+  "shi": 2,
+  "ying": 5,
+  "stage": "二世",
+  "lines": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "symbol": "䷠"
+ },
+ {
+  "id": 34,
+  "name": "大壮",
+  "upper": "震",
+  "lower": "乾",
+  "palace": "坤",
+  "element": "土",
+  "shi": 4,
+  "ying": 1,
+  "stage": "四世",
+  "lines": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "symbol": "䷡"
+ },
+ {
+  "id": 35,
+  "name": "晋",
+  "upper": "离",
+  "lower": "坤",
+  "palace": "乾",
+  "element": "金",
+  "shi": 4,
+  "ying": 1,
+  "stage": "游魂",
+  "lines": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "symbol": "䷢"
+ },
+ {
+  "id": 36,
+  "name": "明夷",
+  "upper": "坤",
+  "lower": "离",
+  "palace": "坎",
+  "element": "水",
+  "shi": 4,
+  "ying": 1,
+  "stage": "游魂",
+  "lines": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  "symbol": "䷣"
+ },
+ {
+  "id": 37,
+  "name": "家人",
+  "upper": "巽",
+  "lower": "离",
+  "palace": "巽",
+  "element": "木",
+  "shi": 2,
+  "ying": 5,
+  "stage": "二世",
+  "lines": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  "symbol": "䷤"
+ },
+ {
+  "id": 38,
+  "name": "睽",
+  "upper": "离",
+  "lower": "兑",
+  "palace": "艮",
+  "element": "土",
+  "shi": 4,
+  "ying": 1,
+  "stage": "四世",
+  "lines": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "symbol": "䷥"
+ },
+ {
+  "id": 39,
+  "name": "蹇",
+  "upper": "坎",
+  "lower": "艮",
+  "palace": "兑",
+  "element": "金",
+  "shi": 4,
+  "ying": 1,
+  "stage": "四世",
+  "lines": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "symbol": "䷦"
+ },
+ {
+  "id": 40,
+  "name": "解",
+  "upper": "震",
+  "lower": "坎",
+  "palace": "震",
+  "element": "木",
+  "shi": 2,
+  "ying": 5,
+  "stage": "二世",
+  "lines": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  "symbol": "䷧"
+ },
+ {
+  "id": 41,
+  "name": "损",
+  "upper": "艮",
+  "lower": "兑",
+  "palace": "艮",
+  "element": "土",
+  "shi": 3,
+  "ying": 6,
+  "stage": "三世",
+  "lines": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "symbol": "䷨"
+ },
+ {
+  "id": 42,
+  "name": "益",
+  "upper": "巽",
+  "lower": "震",
+  "palace": "巽",
+  "element": "木",
+  "shi": 3,
+  "ying": 6,
+  "stage": "三世",
+  "lines": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "symbol": "䷩"
+ },
+ {
+  "id": 43,
+  "name": "夬",
+  "upper": "兑",
+  "lower": "乾",
+  "palace": "坤",
+  "element": "土",
+  "shi": 5,
+  "ying": 2,
+  "stage": "五世",
+  "lines": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "symbol": "䷪"
+ },
+ {
+  "id": 44,
+  "name": "姤",
+  "upper": "乾",
+  "lower": "巽",
+  "palace": "乾",
+  "element": "金",
+  "shi": 1,
+  "ying": 4,
+  "stage": "一世",
+  "lines": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "symbol": "䷫"
+ },
+ {
+  "id": 45,
+  "name": "萃",
+  "upper": "兑",
+  "lower": "坤",
+  "palace": "兑",
+  "element": "金",
+  "shi": 2,
+  "ying": 5,
+  "stage": "二世",
+  "lines": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "symbol": "䷬"
+ },
+ {
+  "id": 46,
+  "name": "升",
+  "upper": "坤",
+  "lower": "巽",
+  "palace": "震",
+  "element": "木",
+  "shi": 4,
+  "ying": 1,
+  "stage": "四世",
+  "lines": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "symbol": "䷭"
+ },
+ {
+  "id": 47,
+  "name": "困",
+  "upper": "兑",
+  "lower": "坎",
+  "palace": "兑",
+  "element": "金",
+  "shi": 1,
+  "ying": 4,
+  "stage": "一世",
+  "lines": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "symbol": "䷮"
+ },
+ {
+  "id": 48,
+  "name": "井",
+  "upper": "坎",
+  "lower": "巽",
+  "palace": "震",
+  "element": "木",
+  "shi": 5,
+  "ying": 2,
+  "stage": "五世",
+  "lines": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "symbol": "䷯"
+ },
+ {
+  "id": 49,
+  "name": "革",
+  "upper": "兑",
+  "lower": "离",
+  "palace": "坎",
+  "element": "水",
+  "shi": 4,
+  "ying": 1,
+  "stage": "四世",
+  "lines": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   0
+  ],
+  "symbol": "䷰"
+ },
+ {
+  "id": 50,
+  "name": "鼎",
+  "upper": "离",
+  "lower": "巽",
+  "palace": "离",
+  "element": "火",
+  "shi": 2,
+  "ying": 5,
+  "stage": "二世",
+  "lines": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "symbol": "䷱"
+ },
+ {
+  "id": 51,
+  "name": "震",
+  "upper": "震",
+  "lower": "震",
+  "palace": "震",
+  "element": "木",
+  "shi": 6,
+  "ying": 3,
+  "stage": "本宫",
+  "lines": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "symbol": "䷲"
+ },
+ {
+  "id": 52,
+  "name": "艮",
+  "upper": "艮",
+  "lower": "艮",
+  "palace": "艮",
+  "element": "土",
+  "shi": 6,
+  "ying": 3,
+  "stage": "本宫",
+  "lines": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "symbol": "䷳"
+ },
+ {
+  "id": 53,
+  "name": "渐",
+  "upper": "巽",
+  "lower": "艮",
+  "palace": "艮",
+  "element": "土",
+  "shi": 3,
+  "ying": 6,
+  "stage": "归魂",
+  "lines": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  "symbol": "䷴"
+ },
+ {
+  "id": 54,
+  "name": "归妹",
+  "upper": "震",
+  "lower": "兑",
+  "palace": "兑",
+  "element": "金",
+  "shi": 3,
+  "ying": 6,
+  "stage": "归魂",
+  "lines": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  "symbol": "䷵"
+ },
+ {
+  "id": 55,
+  "name": "丰",
+  "upper": "震",
+  "lower": "离",
+  "palace": "坎",
+  "element": "水",
+  "shi": 5,
+  "ying": 2,
+  "stage": "五世",
+  "lines": [
+   1,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "symbol": "䷶"
+ },
+ {
+  "id": 56,
+  "name": "旅",
+  "upper": "离",
+  "lower": "艮",
+  "palace": "离",
+  "element": "火",
+  "shi": 1,
+  "ying": 4,
+  "stage": "一世",
+  "lines": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "symbol": "䷷"
+ },
+ {
+  "id": 57,
+  "name": "巽",
+  "upper": "巽",
+  "lower": "巽",
+  "palace": "巽",
+  "element": "木",
+  "shi": 6,
+  "ying": 3,
+  "stage": "本宫",
+  "lines": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "symbol": "䷸"
+ },
+ {
+  "id": 58,
+  "name": "兑",
+  "upper": "兑",
+  "lower": "兑",
+  "palace": "兑",
+  "element": "金",
+  "shi": 6,
+  "ying": 3,
+  "stage": "本宫",
+  "lines": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "symbol": "䷹"
+ },
+ {
+  "id": 59,
+  "name": "涣",
+  "upper": "巽",
+  "lower": "坎",
+  "palace": "离",
+  "element": "火",
+  "shi": 5,
+  "ying": 2,
+  "stage": "五世",
+  "lines": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "symbol": "䷺"
+ },
+ {
+  "id": 60,
+  "name": "节",
+  "upper": "坎",
+  "lower": "兑",
+  "palace": "坎",
+  "element": "水",
+  "shi": 1,
+  "ying": 4,
+  "stage": "一世",
+  "lines": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  "symbol": "䷻"
+ },
+ {
+  "id": 61,
+  "name": "中孚",
+  "upper": "巽",
+  "lower": "兑",
+  "palace": "艮",
+  "element": "土",
+  "shi": 4,
+  "ying": 1,
+  "stage": "游魂",
+  "lines": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "symbol": "䷼"
+ },
+ {
+  "id": 62,
+  "name": "小过",
+  "upper": "震",
+  "lower": "艮",
+  "palace": "兑",
+  "element": "金",
+  "shi": 4,
+  "ying": 1,
+  "stage": "游魂",
+  "lines": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "symbol": "䷽"
+ },
+ {
+  "id": 63,
+  "name": "既济",
+  "upper": "坎",
+  "lower": "离",
+  "palace": "坎",
+  "element": "水",
+  "shi": 3,
+  "ying": 6,
+  "stage": "三世",
+  "lines": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "symbol": "䷾"
+ },
+ {
+  "id": 64,
+  "name": "未济",
+  "upper": "离",
+  "lower": "坎",
+  "palace": "离",
+  "element": "火",
+  "shi": 3,
+  "ying": 6,
+  "stage": "三世",
+  "lines": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "symbol": "䷿"
+ }
+]
